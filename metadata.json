@@ -1,0 +1,6 @@
+{
+  "name": "GCSS",
+  "description": "Gurukul Computer Shiksha Sansthan — institute management app with Admin and Student modes, admissions, fees, batches, courses, certificates, live classes, quizzes, messages, gallery, and keyboard shortcuts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
